@@ -1,7 +1,7 @@
 {
  "_meta": {
   "title": "提唱者マスタ（下書き）",
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "source": "network/tools/master_src.js × data/terms.json",
   "status": "Claude作成の下書き。役割（提唱／代表／関連／整理／機関）・原綴り・年・人物と機関の区分は要レビュー。",
   "schools": [
@@ -1608,7 +1608,8 @@
   "移住・開発ネクサス（migration-development nexus）": "430cebbea1f181c5a69cf0fa993a5c40",
   "累積的因果論（cumulative causation）": "430cebbea1f1815ebfd9fdcc7ee83518",
   "送金の乗数効果（remittance multiplier effect）": "430cebbea1f181d3ac43daaa659afb30",
-  "頭脳循環（brain circulation）": "430cebbea1f1818b86fdfc3d50f5549f"
+  "頭脳循環（brain circulation）": "430cebbea1f1818b86fdfc3d50f5549f",
+  "権利を持つ権利（the right to have rights）": "431cebbea1f18198b3edceb8e607ce06"
  },
  "terms": {
   "d75a3be8a69f48cc8bd8b34f0ff1920b": {
