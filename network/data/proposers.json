@@ -1,7 +1,7 @@
 {
  "_meta": {
   "title": "提唱者マスタ（下書き）",
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "source": "network/tools/master_src.js × data/terms.json",
   "status": "Claude作成の下書き。役割（提唱／代表／関連／整理／機関）・原綴り・年・人物と機関の区分は要レビュー。",
   "schools": [
@@ -1629,7 +1629,8 @@
   "統合概念への5つの中核的批判（Spencer & Charsley）": "433cebbea1f181dda437c4eccfcf80ec",
   "統合過程のヒューリスティック・モデル（Spencer & Charsley）": "433cebbea1f18132a8b9dbf055a44072",
   "統合（integration）": "433cebbea1f18177ad8edc8e6e3533d0",
-  "進歩派のジレンマ（progressive dilemma）": "433cebbea1f1817f8c4dfe98e4d78d59"
+  "進歩派のジレンマ（progressive dilemma）": "433cebbea1f1817f8c4dfe98e4d78d59",
+  "擬似国家（quasi-states）": "437cebbea1f181ba800df9859837bfc6"
  },
  "terms": {
   "d75a3be8a69f48cc8bd8b34f0ff1920b": {
