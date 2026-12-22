@@ -1,7 +1,7 @@
 {
  "_meta": {
   "title": "提唱者マスタ（下書き）",
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "source": "network/tools/master_src.js × data/terms.json",
   "status": "Claude作成の下書き。役割（提唱／代表／関連／整理／機関）・原綴り・年・人物と機関の区分は要レビュー。",
   "schools": [
@@ -1631,7 +1631,17 @@
   "統合（integration）": "433cebbea1f18177ad8edc8e6e3533d0",
   "進歩派のジレンマ（progressive dilemma）": "433cebbea1f1817f8c4dfe98e4d78d59",
   "擬似国家（quasi-states）": "437cebbea1f181ba800df9859837bfc6",
-  "核のタブー（nuclear taboo）": "907cebbea1f1830c97cc0196bab3ff5a"
+  "核のタブー（nuclear taboo）": "907cebbea1f1830c97cc0196bab3ff5a",
+  "オートクトニー（autochthony）": "43ecebbea1f18184b913ca8ce2f4ee25",
+  "事実上のシティズンシップ（de facto citizenship）": "43ecebbea1f181009b6be221ad82cc74",
+  "差異主義的レイシズム（differentialist racism）": "43ecebbea1f1812b9b18ec8bad8fc33b",
+  "エスノナショナリズム（ethnonationalism）": "43ecebbea1f18116927fe81a33501b41",
+  "シティズンシップ（citizenship）": "43ecebbea1f181acbfe6e484e9fb4f72",
+  "デニズン（denizen）": "43ecebbea1f18122b261f0d140d55682",
+  "トランスナショナル・シティズンシップ（transnational citizenship）": "43ecebbea1f181b39d40f700d06a6388",
+  "居住に基づくシティズンシップ（residence-based citizenship）": "43ecebbea1f181eaa442cde87a817ff2",
+  "意味ある人間の関与（meaningful human control）": "43ecebbea1f18167a4cec9422b039d3d",
+  "責任の空白（responsibility gap）": "43ecebbea1f1818eaf97e46ce8eb46c8"
  },
  "terms": {
   "d75a3be8a69f48cc8bd8b34f0ff1920b": {
