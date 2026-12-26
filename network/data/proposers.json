@@ -1,7 +1,7 @@
 {
  "_meta": {
   "title": "提唱者マスタ（下書き）",
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "source": "network/tools/master_src.js × data/terms.json",
   "status": "Claude作成の下書き。役割（提唱／代表／関連／整理／機関）・原綴り・年・人物と機関の区分は要レビュー。",
   "schools": [
@@ -1646,7 +1646,10 @@
   "フォーラム・ショッピング（forum shopping）": "43ecebbea1f1810a8e1fed8e9e032848",
   "バイオパイラシー（biopiracy）": "43ecebbea1f1810e9a9ede0ea66f04ad",
   "責任の社会的つながりモデル（social connection model）": "43ecebbea1f18169a04fe59d33b8be17",
-  "政策収斂（policy convergence）": "43ecebbea1f1811e82e3dcad7ad406cc"
+  "政策収斂（policy convergence）": "43ecebbea1f1811e82e3dcad7ad406cc",
+  "スポーツウォッシング（sportswashing）": "442cebbea1f181d3bf76e9843922dd0c",
+  "ブルーウォッシング（bluewashing）": "442cebbea1f181ca8646c00ce55add00",
+  "退出・発言・忠誠（exit, voice, and loyalty）": "442cebbea1f1816ca474c0728e27684c"
  },
  "terms": {
   "d75a3be8a69f48cc8bd8b34f0ff1920b": {
