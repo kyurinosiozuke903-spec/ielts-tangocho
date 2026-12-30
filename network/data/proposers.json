@@ -1,7 +1,7 @@
 {
  "_meta": {
   "title": "提唱者マスタ（下書き）",
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "source": "network/tools/master_src.js × data/terms.json",
   "status": "Claude作成の下書き。役割（提唱／代表／関連／整理／機関）・原綴り・年・人物と機関の区分は要レビュー。",
   "schools": [
@@ -1651,7 +1651,16 @@
   "ブルーウォッシング（bluewashing）": "442cebbea1f181ca8646c00ce55add00",
   "退出・発言・忠誠（exit, voice, and loyalty）": "442cebbea1f1816ca474c0728e27684c",
   "創設的効果説（constitutive theory of recognition）": "443cebbea1f18180b351f58fa1c83546",
-  "宣言的効果説（declaratory theory of recognition）": "443cebbea1f181ca9952e99da2f171df"
+  "宣言的効果説（declaratory theory of recognition）": "443cebbea1f181ca9952e99da2f171df",
+  "移民国家（migration state）": "446cebbea1f1811abf24fc3d4a50267e",
+  "多元的ナショナリズム（plural nationalism）": "446cebbea1f1816da95ae734efe880c9",
+  "新部族的ナショナリズム（neo-tribal nationalism）": "446cebbea1f181d4bb53d81064747b44",
+  "重要な他者（Significant Other）": "446cebbea1f181b4a11fee9b5741bed1",
+  "他者化（othering）": "446cebbea1f181f5b9dee5fa96707496",
+  "キューイング（cueing）": "446cebbea1f181b9a9efe221b1be2d01",
+  "接触理論（contact theory）": "446cebbea1f18162976aeaa41752e3ab",
+  "適応戦略（accommodative strategy）": "446cebbea1f18170b022d896108b3119",
+  "集団脅威理論（group threat theory）": "446cebbea1f1815b9c2fff56bbe5cbaa"
  },
  "terms": {
   "d75a3be8a69f48cc8bd8b34f0ff1920b": {
